@@ -1,0 +1,16 @@
+{
+  "name": "react-accessible-combobox",
+  "version": "1.0.0",
+  "description": "WCAG 2.1 AA compliant combobox component — keyboard navigation, screen reader support, TypeScript",
+  "main": "src/index.ts",
+  "keywords": ["react", "combobox", "accessibility", "wcag", "typescript", "a11y"],
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
